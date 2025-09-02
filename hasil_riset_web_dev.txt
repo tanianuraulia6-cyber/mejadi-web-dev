@@ -1,0 +1,72 @@
+Kalau ingin jadi Web Developer, kamu butuh belajar secara bertahap biar nggak bingung. Aku urutin dari dasar sampai lanjut ya:
+
+1. Dasar Web
+
+HTML → struktur halaman web (ibarat rangka rumah).
+
+CSS → tampilan dan gaya (warna, layout, animasi sederhana).
+
+JavaScript → logika interaktif (misalnya tombol klik, popup, dll).
+
+2. Frontend Development (tampilan yang dilihat user)
+
+Responsive Design (biar web bagus di HP & laptop) → pakai Flexbox, Grid, dan framework seperti Bootstrap atau Tailwind CSS.
+
+JavaScript Lanjutan → DOM Manipulation, Event Handling, Asynchronous (fetch API).
+
+Framework/Library:
+
+React.js (paling populer sekarang),
+
+atau Vue.js, Angular (opsional).
+
+Version Control: Git & GitHub (penting buat kerja tim).
+
+3. Backend Development (otak server)
+
+Pilih salah satu bahasa backend:
+
+JavaScript (Node.js + Express.js)
+
+atau Python (Django, Flask, FastAPI)
+
+atau PHP (Laravel)
+
+Database:
+
+SQL → MySQL, PostgreSQL
+
+NoSQL → MongoDB
+
+4. Fullstack Skills (gabungan)
+
+Kalau udah paham frontend & backend → kamu bisa jadi Fullstack Web Developer.
+Belajar bagaimana frontend komunikasi dengan backend lewat API (REST / GraphQL).
+
+5. Skill Tambahan (penting di dunia kerja)
+
+Deployment: Hosting web pakai Netlify, Vercel, Render, atau AWS.
+
+Authentication & Security: login, JWT, hashing password.
+
+Testing & Debugging.
+
+Problem Solving → logika algoritma dasar.
+
+6. Soft Skill
+
+Bisa kerja tim (GitHub workflow).
+
+Baca dokumentasi (penting banget).
+
+Terbiasa belajar hal baru, karena teknologi web cepat berubah.
+
+👉 Jalur belajar singkat:
+
+HTML → CSS → JavaScript → Git.
+
+Framework frontend (React).
+
+Backend (Node.js + Database).
+
+Bangun project (portfolio penting banget!).
